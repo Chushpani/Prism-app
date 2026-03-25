@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PRISM.EditPage">
+
+    <ScrollView>
+        <StackLayout>
+            <Picker x:Name="PickName" Margin="20"/>
+            <Entry Placeholder="Дата начала подписки" x:Name="DateStart" Margin="20"/>
+            <Entry Placeholder="Дата конца подписки" x:Name="DateEnd" Margin="20"/>
+            <Entry Placeholder="Цена" x:Name="Price" Margin="20"/>
+            <Entry Placeholder="Категория" x:Name="Category" Margin="20"/>
+            <Button Text="Сохранить изменения" 
+                Margin="20"
+                Clicked="SaveClick"/>
+        </StackLayout>
+    </ScrollView>
+</ContentPage>

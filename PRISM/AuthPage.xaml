@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PRISM.AuthPage">
+
+    <ScrollView>
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="60"/>
+                <RowDefinition/>
+                <RowDefinition Height="90"/>
+            </Grid.RowDefinitions>
+
+            <Label Text="Авторизация"
+                   Style="{StaticResource Headline}"
+                   TextColor="MediumPurple"
+                   VerticalTextAlignment="Center"/>
+            <StackLayout Grid.Row="1">
+                <Entry Placeholder="Введите почту" x:Name="Email" Margin="20"/>
+                <Entry Placeholder="Введите пароль" x:Name="Password" Margin="20" IsPassword="True"/>
+            </StackLayout>
+
+            <Button Text="Вход"
+                Margin="20"
+                Grid.Row="2"
+                Clicked="AuthClick"/>
+            
+
+        </Grid>
+    </ScrollView>
+</ContentPage>

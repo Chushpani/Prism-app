@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PRISM.StatPage">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="60"/>
+            <RowDefinition Height="60"/>
+            <RowDefinition Height="1*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition/>
+            <ColumnDefinition/>
+        </Grid.ColumnDefinitions>
+        <Label Text="Начальная дата поиска"
+               TextColor="MediumPurple"
+               VerticalTextAlignment="Center"
+               HorizontalTextAlignment="Center"
+               Margin="5"/>
+        <Label Text="Конечная дата поиска"
+               TextColor="MediumPurple"
+               VerticalTextAlignment="Center"
+               HorizontalTextAlignment="Center"
+               Margin="5" Grid.Column="1"/>
+        <DatePicker x:Name="DatePickerStart" DateSelected="DatePickerStart_DateSelected" Margin="5" Grid.Row="1" HorizontalOptions="Center"/>
+        <DatePicker x:Name="DatePickerEnd" DateSelected="DatePickerEnd_DateSelected" Grid.Column="1" Margin="5" Grid.Row="1" HorizontalOptions="Center"/>
+        <ScrollView Grid.Row="2" Grid.ColumnSpan="2">
+            <CollectionView Margin="20" x:Name="graphCollecionView">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition/>
+                                <RowDefinition/>
+                            </Grid.RowDefinitions>
+                            <Label Text="{Binding Category}" Margin="5"/>
+                            <GraphicsView Grid.Row="1" Drawable="{Binding Drawable}"
+                                HeightRequest="200"
+                                WidthRequest="300" />
+                        </Grid>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </ScrollView>
+    </Grid>
+</ContentPage>

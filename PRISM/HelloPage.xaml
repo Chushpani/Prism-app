@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="PRISM.HelloPage">
+
+    <ScrollView>
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="3*"/>
+                <RowDefinition/>
+                <RowDefinition/>
+                <RowDefinition Height="3*"/>
+            </Grid.RowDefinitions>
+
+            <Label Text="Prism-APP"
+                   Style="{StaticResource Headline}"
+                   TextColor="MediumPurple"
+                   VerticalTextAlignment="Center"/>
+            <Button Text="Регистрация" 
+                    Margin="20"
+                    Grid.Row="1"
+                    Clicked="ToRegisterPage"/>
+            <Button Text="Вход"
+                    Margin="20"
+                    Grid.Row="2"
+                    Clicked="ToAuthPage"/>
+        </Grid>
+    </ScrollView>
+</ContentPage>
